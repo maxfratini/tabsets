@@ -3013,7 +3013,7 @@
       "id": "65a6b05b-dda3-42ee-96ab-5244e6af111c",
       "name": "SportTV",
       "created": 1778431668768,
-      "updated": 1794155077470,
+      "updated": 1796416969379,
       "tabs": [
         {
           "created": 1793469255959,
@@ -3065,9 +3065,9 @@
         {
           "created": 1778443715458,
           "updated": 1778443715458,
-          "lastActive": 1794154833565,
-          "activatedCount": 15,
-          "chromeTabId": 1576871966,
+          "lastActive": 1796416968737,
+          "activatedCount": 18,
+          "chromeTabId": 1576876282,
           "favIconUrl": "https://rojadirectaplay.com/img/logo-futbol-libre.png",
           "url": "https://rojadirectaplay.com/",
           "title": "Roja Directa TV | Fútbol en vivo y canales deportivos en HD",
@@ -3153,7 +3153,7 @@
           "quickaccess": "",
           "log": [],
           "lastChangeBy": "",
-          "readingTime": 0,
+          "readingTime": 641,
           "useInIframe": true,
           "details": "DEFAULT",
           "id": "17a5eaf7-e0e9-4d50-96bf-5ede6a221a02"
@@ -3239,7 +3239,7 @@
       },
       "window": "current",
       "origin": "",
-      "size": 4774,
+      "size": 4633,
       "loaded": 0,
       "lastChangeBy": "",
       "augmentedData": {
@@ -3248,15 +3248,7 @@
       },
       "monitoredTabs": [],
       "newTabSource": false,
-      "lastChange": {
-        "date": 1794155077470,
-        "changedBy": "",
-        "event": "tab-edited",
-        "element": "tab",
-        "change": "edited",
-        "elementId": "7d30abf9-7835-4014-8bc1-a166bcff2afc",
-        "tabsetId": "http://www.rojadirecta.eu/"
-      }
+      "folderActive": "b0dcb86f-ba56-40e9-bd0d-3d2d55098b2c"
     },
     {
       "id": "6a2b174c-b57c-4820-a658-136db46db7c6",
@@ -3693,7 +3685,7 @@
       "id": "b0dcb86f-ba56-40e9-bd0d-3d2d55098b2c",
       "name": "Cogita",
       "created": 1770112564479,
-      "updated": 1782478632966,
+      "updated": 1796542144480,
       "tabs": [
         {
           "created": 1782478632960,
@@ -4139,7 +4131,7 @@
       },
       "window": "current",
       "origin": "",
-      "size": 8652,
+      "size": 8447,
       "loaded": 0,
       "lastChangeBy": "",
       "augmentedData": {
@@ -4147,16 +4139,7 @@
         "readonly": true
       },
       "monitoredTabs": [],
-      "newTabSource": false,
-      "lastChange": {
-        "date": 1782478632966,
-        "changedBy": "",
-        "event": "tab-added",
-        "element": "tab",
-        "change": "added",
-        "elementId": "f56ca826-cbfc-43a9-8e0f-4fb31c7be56d",
-        "tabsetId": "b0dcb86f-ba56-40e9-bd0d-3d2d55098b2c"
-      }
+      "newTabSource": false
     },
     {
       "id": "dc8ff665-58b6-4542-b3db-119532fcc2d4",
